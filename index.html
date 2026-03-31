@@ -6,7 +6,7 @@
      <link rel="stylesheet" href="02-index.css">
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" class="stylesheet">
      <link rel="icon" type="image/x-icon" href="due.jpeg">
-     <title>Mon Portfolio :)</title>
+     <title>Mon Portfolio</title>
 </head>
 <body>
    
@@ -37,7 +37,14 @@
           <i class="fas fa-bars"></i>
         </div>
 
-     :
+   <nav class="navbar" id="navbar">
+    <ul>
+      <li><a href="#home">Accueil</a></li>
+      <li><a href="#about">À propos</a></li>
+      <li><a href="#projets">Projets</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+   </nav>
     </div>
   </div>
 </header>
@@ -52,7 +59,7 @@ Bienvenue sur mon site portfolio ! Je suis doae harwal j'ai une  licence en dév
 </p>
             
             <div class="btn-group">
-                <a href="DOAE HARWAL.pdf" class="btn active" title="Cv" >Download CV</a>
+                <a href="doae harwal CV.pdf" class="btn active" title="Cv" >Download CV</a>
             </div>
 
             <div class="social">
@@ -118,9 +125,9 @@ Bienvenue sur mon site portfolio ! Je suis doae harwal j'ai une  licence en dév
                 </div>
                 
                  <div class="project">
-                    <img src="Capture d’écran (28).png" alt="">
-                    <h4  style="color: #0a192f;">Crud</h4>
-                    <p style="  color: #333; "> Crud Laravel</p>
+                    <img src="Capture d’écran (273).png" alt="">
+                    <h4  style="color: #0a192f;">E-Commerce</h4>
+                    <p style="  color: #333; ">Bibliothèque Digitale</p>
                  </div>
 
                 <div class="project">
@@ -206,33 +213,33 @@ Création d'un site Web de portfolio en utilisant HTML, CSS . Il sert de plate-f
     isMusicPlaying = !isMusicPlaying;
   });
 
-  // ===== GESTION DES PROJETS - CLIC SUR IMAGE =====
+  
   const projectImages = document.querySelectorAll('.project img');
   
   projectImages.forEach(img => {
     img.addEventListener('click', function() {
       const project = this.closest('.project');
       
-      // Retirer la classe active de tous les projets
+     
       document.querySelectorAll('.project').forEach(p => {
         p.classList.remove('active');
       });
       
-      // Ajouter la classe active au projet cliqué
+   
       project.classList.add('active');
     });
   });
 
-  // ===== GESTION DU FORMULAIRE DE CONTACT =====
+ 
   const form = document.querySelector('form[action="https://formspree.io/f/xeoydkqp"]');
   
   form.addEventListener('submit', function(e) {
     e.preventDefault();
     
-    // Récupérer les données du formulaire
+  
     const formData = new FormData(this);
     
-    // Envoyer via fetch
+  
     fetch(this.action, {
       method: 'POST',
       body: formData,

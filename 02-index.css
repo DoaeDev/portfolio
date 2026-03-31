@@ -155,12 +155,21 @@ body {
     flex-shrink: 0;
 }
 .navbar {
-    
-    display: flex;
-    gap: 25px;
-   
-    
+     display: flex;
+     align-items: center;
+     gap: 25px;
 }
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    flex-wrap: nowrap;
+}
+
 .navbar li {
     list-style: none;
 }
@@ -928,7 +937,12 @@ input{
     gap: 18px;
     padding: 20px 0;
     display: none;
-      margin-right: 0 !important;
+    margin-right: 0 !important;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    gap: 18px;
   }
 
   .navbar.active {
